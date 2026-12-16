@@ -12,7 +12,7 @@
 		hidden: config?.hiddenOnMobile ?? pioConfig.hiddenOnMobile,
 		content: config?.dialog ?? pioConfig.dialog ?? {},
 		model: config?.models ??
-			pioConfig.models ?? ["/pio/models/pio/model.json"],
+			pioConfig.models ?? [`${import.meta.env.BASE_URL}pio/models/pio/model.json`],
 	};
 
 	let pioInstance: any = null;
@@ -64,8 +64,8 @@
 		};
 
 		const loadWithIdle = () => {
-			loadScript("/pio/static/l2d.js", "pio-l2d-script")
-				.then(() => loadScript("/pio/static/pio.js", "pio-main-script"))
+			loadScript(`${import.meta.env.BASE_URL}pio/static/l2d.js`, "pio-l2d-script")
+				.then(() => loadScript(`${import.meta.env.BASE_URL}pio/static/pio.js`, "pio-main-script"))
 				.then(() => {
 					setTimeout(initPio, 100);
 				})

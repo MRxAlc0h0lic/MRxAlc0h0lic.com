@@ -106,7 +106,7 @@
 	// Functions
 	async function fetchCalendarData() {
 		try {
-			const res = await fetch("/api/calendar-data.json");
+			const res = await fetch(`${import.meta.env.BASE_URL}api/calendar-data.json`);
 			const data = await res.json();
 			if (Array.isArray(data)) {
 				allPostsData = data;
@@ -280,7 +280,7 @@
 						{@const [, m, d] = post.date.split("-")}
 						{@const dateStr = `${parseInt(m)}-${parseInt(d)}`}
 						<a
-							href="/posts/{post.id}/"
+							href="{import.meta.env.BASE_URL}posts/{post.id}/"
 							class="flex items-center justify-between text-sm transition-colors px-2 py-2 rounded-lg group border border-transparent
 								{isCurrentPost
 								? 'bg-[var(--primary)]/10 text-[var(--primary)] border-[var(--primary)]/10'

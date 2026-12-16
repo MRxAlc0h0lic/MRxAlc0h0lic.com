@@ -22,7 +22,9 @@ import { LinkPreset } from "./types/config";
 
 // 定义站点语言
 const SITE_LANG = "ja"; // 语言代码，例如：'en', 'zh_CN', 'ja' 等。
-const SITE_TIMEZONE = 8; //设置你的网站时区 from -12 to 12 default in UTC+8
+const SITE_TIMEZONE = 8;
+// 站点子路径，必须与 astro.config.mjs 中的 base 保持一致
+const SITE_BASE = "/MRxAlc0h0lic.com/"; //设置你的网站时区 from -12 to 12 default in UTC+8
 export const siteConfig: SiteConfig = {
 	title: "MRxAlc0h0lic",
 	subtitle: "",
@@ -41,7 +43,7 @@ export const siteConfig: SiteConfig = {
 		"Cairo",
 		"Egypt",
 	],
-	siteURL: "https://mrxalc0h0lic.github.io/", // 请替换为你的站点URL，以斜杠结尾
+	siteURL: "https://mrxalc0h0lic.github.io/MRxAlc0h0lic.com/", // 请替换为你的站点URL，以斜杠结尾
 	siteStartDate: "2026-12-16", // 站点开始运行日期，用于站点统计组件计算运行天数
 
 	timeZone: SITE_TIMEZONE,
@@ -139,8 +141,8 @@ export const siteConfig: SiteConfig = {
 	banner: {
 		// 支持单张图片或图片数组，当数组长度 > 1 时自动启用轮播
 		src: {
-			desktop: ["/assets/banner/youssif-banner.webp"], // 桌面横幅图片
-			mobile: ["/assets/banner/youssif-banner.webp"], // 移动横幅图片
+			desktop: [SITE_BASE + "assets/banner/youssif-banner.webp"], // 桌面横幅图片
+			mobile: [SITE_BASE + "assets/banner/youssif-banner.webp"], // 移动横幅图片
 		}, // 使用本地横幅图片
 
 		position: "center", // 等同于 object-position，仅支持 'top', 'center', 'bottom'。默认为 'center'
@@ -247,8 +249,8 @@ export const siteConfig: SiteConfig = {
 };
 export const fullscreenWallpaperConfig: FullscreenWallpaperConfig = {
 	src: {
-		desktop: ["/assets/banner/youssif-banner.webp"], // 桌面横幅图片
-		mobile: ["/assets/banner/youssif-banner.webp"], // 移动横幅图片
+		desktop: [SITE_BASE + "assets/banner/youssif-banner.webp"], // 桌面横幅图片
+		mobile: [SITE_BASE + "assets/banner/youssif-banner.webp"], // 移动横幅图片
 	}, // 使用本地横幅图片
 	position: "center", // 壁纸位置，等同于 object-position
 	carousel: {
@@ -281,7 +283,7 @@ export const navBarConfig: NavBarConfig = {
 		},
 		{
 			name: "About",
-			url: "/content/",
+			url: "/about/",
 			icon: "material-symbols:info",
 			children: [
 				{
@@ -562,7 +564,7 @@ export const sakuraConfig: SakuraConfig = {
 // Pio 看板娘配置
 export const pioConfig: import("./types/config").PioConfig = {
 	enable: false, // 禁用看板娘以提升性能
-	models: ["/pio/models/pio/model.json"], // 默认模型路径
+	models: [SITE_BASE + "pio/models/pio/model.json"], // 默认模型路径
 	position: "left", // 模型位置
 	width: 280, // 默认宽度
 	height: 250, // 默认高度

@@ -62,9 +62,9 @@ if (r < page.lastPage) {
 
 const getPageUrl = (p: number) => {
 	if (p === 1) {
-		return "/";
+		return url("/");
 	}
-	return `/${p}/`;
+	return url(`/${p}/`);
 };
 ---
 

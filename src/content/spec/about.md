@@ -202,7 +202,7 @@ html:not(.dark) .skill-badge { color: #b026ff; border-color: #b026ff; background
 <div class="profile-container">
 <!-- Sidebar Profile -->
 <div class="profile-sidebar">
-<img src="/assets/images/avatar.webp" alt="MRxAlc0h0lic" class="profile-avatar" />
+<img src="/MRxAlc0h0lic.com/assets/images/avatar.webp" alt="MRxAlc0h0lic" class="profile-avatar" />
 <h1 class="profile-name">MRxAlc0h0lic</h1>
 <p class="profile-realname">Youssif Ahmed Ali Zayed · يوسف أحمد علي زايد</p>
 <div class="profile-role">Business Technology Undergraduate | Cybersecurity &amp; CTF Competitor | Embedded Systems &amp; Full-Stack Developer</div>
