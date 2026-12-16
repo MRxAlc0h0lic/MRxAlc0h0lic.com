@@ -4,24 +4,8 @@ export const STORAGE_KEY_VOLUME = "music-player-volume";
 
 export const DEFAULT_VOLUME = 0.7;
 
-export const LOCAL_PLAYLIST: Song[] = [
-	{
-		id: 1,
-		title: "Surah Al-Rahman",
-		artist: "محمود جمال - MAHMOOD GAMAL",
-		cover: "assets/music/cover/quran.webp",
-		url: "assets/music/url/elr7man.mp3",
-		duration: 0,
-	},
-	{
-		id: 2,
-		title: "Surah Al-Mulk",
-		artist: "محمود جمال - MAHMOOD GAMAL",
-		cover: "assets/music/cover/quran.webp",
-		url: "assets/music/url/Al-molk.mp3",
-		duration: 0,
-	},
-];
+// 本地播放列表已清空（原作者的音轨已移除）。添加自有音轨后在此填写。
+export const LOCAL_PLAYLIST: Song[] = [];
 
 export const DEFAULT_SONG: Song = {
 	title: "Sample Song",
